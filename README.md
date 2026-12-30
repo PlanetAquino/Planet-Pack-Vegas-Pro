@@ -1,2 +1,2 @@
 # Planet-Pack-Vegas-Pro
-Planet Pack Suite v2.3 para VEGAS Pro — Transições, Animações, Overlays, Corte de Silêncios (VCutter), Legendas com IA (VCaptions), Render em Lote (Renderize), Conversor (Conv), VPaste e QuickMusic.
+Planet Pack Suite v2.3 para VEGAS Pro — Pack de plugins para VEGAS Pro com transições, animações, overlays, cortes automáticos, Legendas com IA, Render em Lote, e conversor.
