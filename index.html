@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Planet Pack v2.3 — Plugins para VEGAS Pro</title>
+  <meta name="description" content="Baixe o Planet Pack Suite v2.3 para VEGAS Pro. Transições, animações, corte de silêncios, legendas automáticas, render em lote, conversor e muito mais." />
+  <meta name="theme-color" content="#22C7F0" />
+  <meta property="og:title" content="Planet Pack v2.3 — Plugins para VEGAS Pro" />
+  <meta property="og:description" content="Suíte completa com 7 plugins para VEGAS Pro. 30 dias grátis para testar." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2338D2FA'/%3E%3Cstop offset='100%25' stop-color='%23286EDC'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='18' fill='url(%23g)'/%3E%3Cellipse cx='32' cy='32' rx='28' ry='8' fill='none' stroke='%23C8EBFF' stroke-width='4.2' transform='rotate(-26 32 32)'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #101318;
+      --card: #171b23;
+      --card-2: #1d222c;
+      --border: #28303e;
+      --border-hover: #3c4d66;
+      --cyan: #22c7f0;
+      --cyan-hover: #42d4f7;
+      --cyan-dark: #159ec2;
+      --text: #edf2f7;
+      --muted: #8e99aa;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(680px 360px at 50% -60px, rgba(34, 199, 240, 0.14), transparent 70%),
+        var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 480px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 30px 26px;
+      text-align: center;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+    }
+
+    .logo-wrap {
+      width: 68px;
+      height: 68px;
+      margin: 0 auto 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 16px;
+      background: rgba(34, 199, 240, 0.08);
+      border: 1px solid rgba(34, 199, 240, 0.2);
+    }
+
+    .title-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    .badge {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #fff;
+      background: var(--cyan);
+      padding: 3px 9px;
+      border-radius: 6px;
+    }
+
+    .subtitle {
+      font-size: 0.96rem;
+      color: var(--muted);
+      line-height: 1.5;
+      margin-bottom: 20px;
+    }
+
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+      margin-bottom: 26px;
+    }
+
+    .pill {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: #c7d3e3;
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      padding: 5px 10px;
+      border-radius: 999px;
+    }
+
+    .btn-primary {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 15px 20px;
+      border-radius: 11px;
+      background: var(--cyan);
+      color: #07131a;
+      font-size: 1.02rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background 0.15s ease, transform 0.12s ease, box-shadow 0.15s ease;
+      box-shadow: 0 8px 24px rgba(34, 199, 240, 0.25);
+    }
+
+    .btn-primary:hover {
+      background: var(--cyan-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 10px 28px rgba(34, 199, 240, 0.35);
+    }
+
+    .btn-primary:active {
+      background: var(--cyan-dark);
+      transform: translateY(0);
+    }
+
+    .meta {
+      margin-top: 10px;
+      margin-bottom: 22px;
+      font-size: 0.79rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    .secondary-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .btn-secondary {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 11px 12px;
+      border-radius: 9px;
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--cyan);
+      background: #222936;
+      color: #fff;
+    }
+
+    .footer {
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      font-size: 0.78rem;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .footer a {
+      color: var(--cyan);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 440px) {
+      .card { padding: 28px 20px 22px; }
+      h1 { font-size: 1.5rem; }
+      .secondary-row { grid-template-columns: 1fr; }
+      .footer { flex-direction: column; gap: 6px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="logo-wrap" aria-hidden="true">
+      <svg width="44" height="44" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="planetGrad" x1="14" y1="14" x2="50" y2="50" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#38D2FA" />
+            <stop offset="100%" stop-color="#286EDC" />
+          </linearGradient>
+        </defs>
+        <circle cx="32" cy="32" r="17" fill="url(#planetGrad)" />
+        <ellipse cx="32" cy="32" rx="27" ry="7.8" stroke="#C8EBFF" stroke-width="4" transform="rotate(-26 32 32)" />
+      </svg>
+    </div>
+
+    <div class="title-row">
+      <h1>Planet Pack</h1>
+      <span class="badge">v2.3</span>
+    </div>
+
+    <p class="subtitle">
+      Suíte completa de plugins para VEGAS Pro no Windows.<br />
+      Instalação em 1 clique com <strong>30 dias grátis</strong> para testar.
+    </p>
+
+    <div class="pills">
+      <span class="pill">Planet Transitions</span>
+      <span class="pill">VCutter</span>
+      <span class="pill">VCaptions</span>
+      <span class="pill">Renderize</span>
+      <span class="pill">Conv</span>
+      <span class="pill">VPaste</span>
+      <span class="pill">QuickMusic</span>
+    </div>
+
+    <a class="btn-primary" href="https://github.com/PlanetAquino/Planet-Pack-Vegas-Pro/releases/latest/download/Instalador_PlanetPack.exe">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+        <polyline points="7 10 12 15 17 10"/>
+        <line x1="12" y1="15" x2="12" y2="3"/>
+      </svg>
+      Baixar Planet Pack (Windows)
+    </a>
+
+    <p class="meta">
+      Instalador_PlanetPack.exe • Português, English &amp; Español<br />
+      Feche o VEGAS Pro antes de executar o instalador.
+    </p>
+
+    <div class="secondary-row">
+      <a class="btn-secondary" href="https://pay.hotmart.com/E108838243Y?checkoutMode=10" target="_blank" rel="noopener noreferrer">
+        Licença Vitalícia
+      </a>
+      <a class="btn-secondary" href="https://web.telegram.org/k/#@BluePlanetStudios" target="_blank" rel="noopener noreferrer">
+        Atualizações (Telegram)
+      </a>
+    </div>
+
+    <footer class="footer">
+      <span>Criado por <a href="https://linktr.ee/planetaquino" target="_blank" rel="noopener noreferrer">@PlanetAquino</a></span>
+      <a href="https://github.com/PlanetAquino/Planet-Pack-Vegas-Pro" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
+    </footer>
+  </main>
+</body>
+</html>
